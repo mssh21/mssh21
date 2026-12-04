@@ -1,4 +1,4 @@
-# Masashi Otsubo
+# Masashi OHTSUBO
 
 Design Engineer
 
