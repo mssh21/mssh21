@@ -1,55 +1,40 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Masashi%20Otsubo&fontSize=60&animation=fadeIn)
+# Masashi Otsubo
 
-<div align="center">
-  <h3>👋 Hi there! I'm a Design Engineer</h3>
-  <p>Bridging the gap between design and development to create delightful user experiences.</p>
-  <p>I specialize in translating creative designs into clean, efficient code while maintaining design fidelity.</p>
-</div>
+Design Engineer
 
----
+## Projects
 
-### 🎨 Design + Development
+- [NeedBack](https://example.com)
+- [NeedMark](https://example.com)
 
-#### Design Tools
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-FF61F6?style=flat-square&logo=Adobe%20XD&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=Adobe%20Photoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=Adobe%20Illustrator&logoColor=white)
+## Career
 
-#### Frontend Development
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=Next.js&logoColor=white)
+### 2018 — 制作の始まりから終わりまでを担う。
+`ディレクション / Webデザイン / フロントエンド`
 
-#### Styling & Animation
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=Sass&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=Tailwind%20CSS&logoColor=white)
+制作会社のプロジェクトマネージャーとして、顧客との折衝からスケジュール・予算の管理、品質チェックまでを担当。ECサイトやコーポレートサイトなどさまざまな業種のWebサイトを制作し、自社CMSの移行と運用改善にも取り組んだ。
 
-#### Development Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=Visual%20Studio%20Code&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=Storybook&logoColor=white)
+### 2020 — 独立を、新しい挑戦の起点に。
+`UI/UXデザイン / Webデザイン / フロントエンド`
 
----
+フリーランスとして独立し、小売企業の自社Webサイトの制作・運用をデザインからコーディングまで一貫して担当。アプリの画面改善に加え、店舗向けシステムや社内業務システムのUI設計とプロトタイプ作成にも取り組んだ。
 
-### 💼 What I Do
+### 2021 — つくる力を、チームの力へ。
+`ディレクション / フロントエンド`
 
-- 🎨 Design System Development
-- 🔄 Design-Development Collaboration
-- 🖌 UI/UX Implementation
-- ⚡ Interactive Prototyping
-- 📱 Responsive Design
-- 🎭 Animation & Micro-interactions
+Webサイト制作のディレクションとコーディングを兼任。要望のヒアリングから要件定義、提案、納品後のフォローまで窓口を務め、スケジュール・予算の管理と品質チェックも担った。
 
----
+### 2022 — 改善を重ね、サービスを育てる。
+`リードデザイン / UI/UXデザイン / フロントエンド`
 
-### 📫 Let's Connect
-<div align="center">
-  <a href="https://github.com/mssh21">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
+投資サービスのWebサイトでリードデザイナーとして運用・改善を担当。新規ページやLPのデザイン、ユーザーダッシュボードのUI検討とフロントエンド開発に携わり、デザインシステムの構築や全面リニューアル、モバイル最適化を推進。
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer)
+### 2023 — 人の学びを支える、プロダクトへ。
+`プロダクトデザイン / デザインシステム`
+
+企業向けSaaSの学習管理機能で、リリース初期からリードデザイナーを務める。企画・仕様策定からUI/UX設計、デザインシステムの構築・運用、実装支援までを担当。レビュー前のセルフチェックやプロトタイプ生成を支援するFigmaプラグインも開発。
+
+### 2026 — 自らのプロダクトを、つくり育てる。
+`企画 / デザイン / 開発`
+
+動いているWebサイトに直接コメントを残せるレビューツールと、オープンソースの開発者ツールを個人で開発。Claude CodeやCodexを活用し、実際のブラウザーで操作を確かめながら仕上げている。
